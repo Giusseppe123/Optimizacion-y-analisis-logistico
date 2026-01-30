@@ -4,6 +4,7 @@
 
 # Archivo de variables de entorno (contiene API keys y secretos)
 .env
+.env.example
 
 # Archivos de respaldo de variables de entorno
 .env.local
