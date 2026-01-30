@@ -1,0 +1,92 @@
+# ═══════════════════════════════════════════════════════════════
+# ARCHIVOS DE CONFIGURACIÓN SENSIBLES (NO SUBIR AL REPOSITORIO)
+# ═══════════════════════════════════════════════════════════════
+
+# Archivo de variables de entorno (contiene API keys y secretos)
+.env
+
+# Archivos de respaldo de variables de entorno
+.env.local
+.env.*.local
+*.env.backup
+
+# ═══════════════════════════════════════════════════════════════
+# ARCHIVOS TEMPORALES Y CACHÉ DE PYTHON
+# ═══════════════════════════════════════════════════════════════
+
+# Caché de bytecode de Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Archivos compilados de Python
+*.pyc
+*.pyo
+*.pyd
+
+# Distribuciones y builds
+*.egg
+*.egg-info/
+dist/
+build/
+*.whl
+
+# ═══════════════════════════════════════════════════════════════
+# REPORTES GENERADOS (OPCIONAL - DESCOMENTAR SI NO QUIERES SUBIRLOS)
+# ═══════════════════════════════════════════════════════════════
+
+# Descomenta la siguiente línea si no quieres subir los reportes generados
+Reportes/*.md
+
+# Pero mantén la carpeta
+!Reportes/.gitkeep
+
+# ═══════════════════════════════════════════════════════════════
+# ARCHIVOS DEL SISTEMA OPERATIVO
+# ═══════════════════════════════════════════════════════════════
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Linux
+*~
+
+# ═══════════════════════════════════════════════════════════════
+# ENTORNOS VIRTUALES DE PYTHON
+# ═══════════════════════════════════════════════════════════════
+
+venv/
+.venv/
+env/
+ENV/
+
+# ═══════════════════════════════════════════════════════════════
+# IDEs Y EDITORES
+# ═══════════════════════════════════════════════════════════════
+
+# Visual Studio Code
+.vscode/
+*.code-workspace
+
+# PyCharm
+.idea/
+*.iml
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# ═══════════════════════════════════════════════════════════════
+# ARCHIVOS DE PRUEBA TEMPORALES
+# ═══════════════════════════════════════════════════════════════
+
+test_*.py
+*_test.py
+temp_*.py
